@@ -1,0 +1,108 @@
+h1, h2 {
+    margin: 8px;
+    padding: 0px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.month-and-year {
+    display: flex;
+    justify-content: center;
+}
+
+#back-button, #month-and-year-text, #front-button {
+    margin: 8px;
+}
+
+.night-sky {
+    display: flex;
+    justify-content: center;
+    margin: 195px;
+}
+
+.add-a-win {
+    display: flex;
+    justify-content: center;
+}
+
+#add-win-button {
+    margin: 16px 8px; /* 16px is for top and bottom margin; 8px is for left and right*/
+}
+
+/* css code for the modal form */
+.modal-close-button {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.modal-heading-elements {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#modal-heading {
+    margin-top: 16px;
+    margin-bottom: 0px;
+}
+
+#modal-subheading {
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.modal-main-input {
+    display: flex;
+    flex-direction: column;
+}
+
+#modal-main-input-title {
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+.modal-opt-input {
+    display: flex;
+    flex-direction: column;
+}
+
+#modal-opt-input-title {
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+#modal-opt-input-text {
+    margin-bottom: 16px;
+    height: 64px;
+}
+
+textarea {
+    resize: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ 
+.modal-choose-star {
+    display: flex;
+    justify-content: center;
+}
+
+.small-star, .large-star {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 4px 32px;
+}
+
+#small-star-text, #large-star-text {
+    margin-top: 8px;
+    margin-bottom: 2px;
+}
+
+.modal-add-note {
+    display: flex;
+    justify-content: center;
+}
