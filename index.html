@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starry Night - Tiny Wins</title>
+    <!--html connection to css file-->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--basic structure: header, month navigation, space to add notes, add button-->
+    <div class="header">
+        <h1 id="main-heading">Starry Night</h1>
+        <h2 id="sub-heading">Tiny Wins</h2>
+    </div>
+    <div class="month-and-year">
+        <button id="back-button"><</button>
+        <h3 id="month-and-year-text">December 2026</h3>
+        <button id="front-button">></button>
+    </div>
+    <div class="night-sky">
+        <p>X</p>
+    </div>
+    <div class="add-a-win">
+        <button id="add-win-button">+</button>
+        <h4 id="add-win-text">Add a Win</h4>
+    </div>
+
+    <!--modal which pops up when "+" button is clicked-->
+    <dialog id="add-a-win-form">
+        <form method="dialog">
+            <div class="modal-close-button">
+                <button id="modal-close-button">X</button>
+            </div>
+        </form>
+        <div class="modal-heading-elements">
+            <h3 id="modal-heading">A little something to remember</h3>
+            <p id="modal-subheading">Every little win deserves a place in your sky</p>
+        </div>
+        <hr class="divider">
+        <div class="modal-main-input">
+            <h4 id="modal-main-input-title">What did you accomplish?</h4>
+            <input id="modal-main-input-text" placeholder="e.g. Finally finished my project!">
+        </div>
+        <div class="modal-opt-input">
+            <h4 id="modal-opt-input-title">Anything else you want to remember?</h4>
+            <textarea id="modal-opt-input-text" placeholder="e.g. I've been working on this project for so long. I'm so happy it's finally done!"></textarea>
+        </div>
+        <hr class="divider">
+        <div class="modal-choose-star">
+            <div class="small-star">
+                <button id="small-star-icon">X</button>
+                <p id="small-star-text">Small star</p>
+            </div>
+            <div class="large-star">
+                <button id="large-star-icon">X</button>
+                <p id="large-star-text">Large star</p>
+            </div>
+        </div>
+        <hr class="divider">
+        <div class="modal-add-note">
+            <button id="add-to-sky-button">Add to my sky</button>
+        </div>
+    </dialog>
+
+    <!--html connection to js file-->
+    <script src="script.js"></script>
+</body>
+</html>
